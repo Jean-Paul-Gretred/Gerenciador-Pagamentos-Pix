@@ -1,0 +1,30 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="SwPix.Properties" GeneratedClassName="Settings1">
+  <Profiles />
+  <Settings>
+    <Setting Name="Modelo" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">Produção</Value>
+    </Setting>
+    <Setting Name="CaminhoCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CERTIFICADO </Value>
+    </Setting>
+    <Setting Name="SenhaCertificado" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">SENHA CERTIFICADO</Value>
+    </Setting>
+    <Setting Name="Client_id" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CLIENT_ID API</Value>
+    </Setting>
+    <Setting Name="Servidor_BD" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">SERVIDOR SQL</Value>
+    </Setting>
+    <Setting Name="Nome_BD_PRODUÇÃO" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">BANCO DE DADOS</Value>
+    </Setting>
+    <Setting Name="PX_CHAVE" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CHAVE PIX</Value>
+    </Setting>
+    <Setting Name="Client_secret" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">CLIENT_SECRET API</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
