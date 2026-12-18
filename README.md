@@ -1,4 +1,4 @@
-# Pix-Payment-Manager
+# Gerenciador de Pagamentos Pix
 
 Aplicação C# Windows Forms para gerenciamento de operações Pix por APIs bancárias.
 
