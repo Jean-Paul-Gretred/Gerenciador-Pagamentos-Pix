@@ -34,7 +34,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CERTIFICADO ")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CAMINHO_CERTIFICADO")]
         public string CaminhoCertificado {
             get {
                 return ((string)(this["CaminhoCertificado"]));
@@ -43,7 +43,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("SENHA CERTIFICADO")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_SENHA_CERTIFICADO")]
         public string SenhaCertificado {
             get {
                 return ((string)(this["SenhaCertificado"]));
@@ -52,7 +52,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CLIENT_ID API")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CLIENT_ID")]
         public string Client_id {
             get {
                 return ((string)(this["Client_id"]));
@@ -61,7 +61,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("SERVIDOR SQL")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_SERVIDOR_BD")]
         public string Servidor_BD {
             get {
                 return ((string)(this["Servidor_BD"]));
@@ -70,7 +70,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("BANCO DE DADOS")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_NOME_BD_PRODUCAO")]
         public string Nome_BD_PRODUÇÃO {
             get {
                 return ((string)(this["Nome_BD_PRODUÇÃO"]));
@@ -79,7 +79,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CHAVE PIX")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_PX_CHAVE")]
         public string PX_CHAVE {
             get {
                 return ((string)(this["PX_CHAVE"]));
@@ -88,7 +88,7 @@ namespace SwPix.Properties {
         
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("CLIENT_SECRET API")]
+        [global::System.Configuration.DefaultSettingValueAttribute("YOUR_CLIENT_SECRET")]
         public string Client_secret {
             get {
                 return ((string)(this["Client_secret"]));
